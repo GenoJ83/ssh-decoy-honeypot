@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-20T02:11:01Z", "source_ip": "198.51.100.24", "source_port": 51204, "client_banner": "SSH-2.0-libssh_0.9.6", "username": "root", "password_len": 8, "event_type": "AUTH_ATTEMPT", "mitre_technique": "T1110"}
+{"timestamp": "2026-12-20T02:11:03Z", "source_ip": "198.51.100.24", "source_port": 51209, "client_banner": "SSH-2.0-libssh_0.9.6", "username": "admin", "password_len": 10, "event_type": "AUTH_ATTEMPT", "mitre_technique": "T1110"}
+{"timestamp": "2026-12-20T02:11:05Z", "source_ip": "198.51.100.24", "source_port": 51214, "client_banner": "SSH-2.0-libssh_0.9.6", "username": "ubuntu", "password_len": 6, "event_type": "AUTH_ATTEMPT", "mitre_technique": "T1110"}
+{"timestamp": "2026-12-20T02:11:08Z", "source_ip": "198.51.100.24", "source_port": 51221, "client_banner": "SSH-2.0-libssh_0.9.6", "username": "deploy", "password_len": 12, "event_type": "AUTH_ATTEMPT", "mitre_technique": "T1110"}
+{"timestamp": "2026-12-20T03:04:15Z", "source_ip": "203.0.113.77", "source_port": 44811, "client_banner": "SSH-2.0-OpenSSH_8.9", "username": "git", "password_len": 9, "event_type": "BANNER_PROBE", "mitre_technique": "T1595"}
