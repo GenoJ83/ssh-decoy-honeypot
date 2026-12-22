@@ -78,8 +78,8 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps({"captured_count": len(captured), "events": captured}, indent=2))
         else:
             print(f"Simulated {len(captured)} localhost SSH decoy sessions:")
-            for ev in captured:
-                print(f"  [{ev['event_type']}] user={ev['username']} banner={ev['client_banner']} fp={ev['fingerprint']}")
+            for item in captured:
+                print(f"  [{item['event_type']}] user={item['username']} banner={item['client_banner']} fp={item['fingerprint']}")
         return 0
 
     async def _serve() -> None:
